@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Rob 👋
 
-<!--
-**rjah-labs/rjah-labs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an engineering student based in Brisbane, Australia, specialising in signals and systems, digital communications, and networking. This is my corner of GitHub — part study hub, part portfolio, and part proof that I actually did the work.
 
-Here are some ideas to get you started:
+## 📚 What I'm Currently Studying
+- **Signals & Systems** — Laplace transforms, LTI systems, circuit analysis
+- **Digital Communications** — Line coding, modulation schemes, CRC error detection
+- **Networking** — Shortest path algorithms, graph theory, network design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+- **MATLAB** — Signal processing, modulation analysis, graph visualisation
+- **LaTeX** — Technical documentation and assignment writeups
+- **Python** — General purpose scripting and analysis
+- **Adobe Illustrator** — Technical and creative design work
+
+## 📁 What You'll Find Here
+- Course notes and revision material
+- MATLAB scripts and implementations
+- Assignment work and solutions
+- Project portfolios as they develop
+
+## 📬 Get in Touch
+Feel free to explore, and if something here is useful to you — great, that's the point.
